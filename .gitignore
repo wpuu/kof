@@ -1,0 +1,20 @@
+# Keep ROM binaries, archives and emulator artifacts outside this record repository.
+*.zip
+*.7z
+*.rar
+*.rom
+*.bin
+*.p[0-9]
+*.c[0-9]
+*.m[0-9]
+*.s[0-9]
+*.v[0-9]
+*.nv
+*.sav
+*.sta
+*.dmp
+*.exe
+*.dll
+roms/
+bios/
+local/

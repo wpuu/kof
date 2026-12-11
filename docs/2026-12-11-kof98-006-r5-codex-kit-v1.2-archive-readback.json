@@ -1,0 +1,27 @@
+{
+  "project": "KOF98-006",
+  "archive_commit": "38b58b339e318341b5e183f11bed1fbe6b583102",
+  "main_head_at_readback": "38b58b339e318341b5e183f11bed1fbe6b583102",
+  "zip_path": "design/kof98-006-r5-codex-kit-v1.2-accepted.zip",
+  "local_bytes": 362725,
+  "downloaded_bytes": 362725,
+  "local_sha256": "889383353740e3e654d27a701cfc1d139f7c175d95edef009a5cb6134f37fd0f",
+  "downloaded_sha256": "889383353740e3e654d27a701cfc1d139f7c175d95edef009a5cb6134f37fd0f",
+  "git_blob_sha1": "e62bfe679fc33af4942ed1db86ab9da861231fb9",
+  "full_binary_readback": "PASS",
+  "readback_method": "Fetched complete committed file via GitHub Contents API with base64 encoding, decoded all bytes and independently computed SHA-256; source and remote byte length and hash matched.",
+  "checksum_file": "PASS",
+  "source_zip_crc": "PASS",
+  "source_manifest_verified": 158,
+  "source_zip_entries": 159,
+  "archive_changes": [
+    "design/kof98-006-r5-codex-kit-v1.2-accepted.zip",
+    "design/kof98-006-r5-codex-kit-v1.2-accepted.zip.sha256",
+    "docs/2026-12-11-kof98-006-r5-codex-kit-v1.2-accepted.md"
+  ],
+  "actual_rom_modified": false,
+  "actual_rom_binding_verified": false,
+  "actual_gap_root_cause_proven": false,
+  "windows_entry_tested": false,
+  "status": "ARCHIVE_PASS_OFFLINE_ACCEPTED_REAL_ROM_HOLD"
+}

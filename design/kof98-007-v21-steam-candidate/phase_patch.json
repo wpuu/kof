@@ -1,0 +1,323 @@
+{
+  "schema": "KOF98-007-V21-steam-phase-retiming-candidate",
+  "source_archive": "design/kof98-007-clocktower-v20-approved-art.zip",
+  "source_git_blob_sha": "2c2b76810e4d63a4c48c10ba3d5a322b3d587582",
+  "source_main_dimensions": [
+    768,
+    256
+  ],
+  "status": "UNAPPROVED_OFFLINE_ART_PREVIEW_ONLY",
+  "description": "At each native main-layer coordinate, source phase = (destination phase + 2-bit shift) mod 4. Copy original same-coordinate RGBA and index values. No replacement palette, no added tile positions or extra phase slots. Gear rectangles and overlapping steam pixels are unchanged.",
+  "tile_encoding": "64 bytes per tile, 16x16, row-major, 4 pixels/byte, low two bits for first pixel; missing tiles/pixels use shift 0.",
+  "tiles": [
+    {
+      "x": 44,
+      "y": 1,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAIAgAAAgAAiIgAACgAoAAAgggAgIACAg=="
+    },
+    {
+      "x": 43,
+      "y": 1,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAACAoAAAgKgAAAKIgAAAKA=="
+    },
+    {
+      "x": 43,
+      "y": 2,
+      "shift_2bit_base64": "AACgCgAAoiAAoCwgMI+/qsC/OK7wv+iuw/yvoP/wr7D//7+zAz+86/z//6z8/8+v/zM/D8/8Pz8P8z8PPzPA/w=="
+    },
+    {
+      "x": 44,
+      "y": 2,
+      "shift_2bit_base64": "iAooAKCqCCioAoKCoIoKKKqqAgCqqCoCCiqoAqoiKgiuqKoCIgIKAI6qgACPqgoAs64AAMOCAgAAAAAAgDwAAA=="
+    },
+    {
+      "x": 42,
+      "y": 2,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAA/AAAAPAAAAAzAAAA/wD8A/wA/zM8wP88/8D///Pw/wA8/P//zw=="
+    },
+    {
+      "x": 41,
+      "y": 3,
+      "shift_2bit_base64": "AAAAwAAAAPAAAAD/AAAA/wAA8P8FAPD/VQDA/xUA8P8EAP//FQD//1UA/D9VAPz8FQDwPxUA8AMFAAAPAADwAw=="
+    },
+    {
+      "x": 42,
+      "y": 3,
+      "shift_2bit_base64": "/wz8D/8P/Pz/z////z/z///P/z//P/zz/D//////8w/8//8P8/88A/z/PwDPD8zAz8APwP8//DD/MAwAPw8wAA=="
+    },
+    {
+      "x": 43,
+      "y": 3,
+      "shift_2bit_base64": "//z//8DzPPzDPwP/D/AwPw/z88D/PzwD8P/8Mw8//PDzAwAA/88AAP8MAAD/AwAA/AAAAP8AAAAAAAAADwAAAA=="
+    },
+    {
+      "x": 44,
+      "y": 3,
+      "shift_2bit_base64": "szAAADAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 40,
+      "y": 3,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAABQAQAVVFVAVVUAUBRVAFBVBVVVVVUAQVVFQVVVRQ=="
+    },
+    {
+      "x": 39,
+      "y": 3,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAUAAAAFAAAAAAAABQVQAAVFAAAAAQAFBAVQ=="
+    },
+    {
+      "x": 39,
+      "y": 4,
+      "shift_2bit_base64": "AFAUEABVVQUAVBFUEEBVFQBAVRAAEBRAEAAEEBAAEQFQAFAAAEABEABVAABEQQAEUBAARAEAEEEFAARQAQAUVQ=="
+    },
+    {
+      "x": 40,
+      "y": 4,
+      "shift_2bit_base64": "UFVVRQBVVQAFUQUVUFVBBABFFQFVVQEAVUUFAFQRAABVEQAAVBEAAFUFAABQAQAAUAAAABUAAAAFAAAAAAAAAA=="
+    },
+    {
+      "x": 41,
+      "y": 4,
+      "shift_2bit_base64": "AQDw8AAA8MAAAPD8AADA8AAAwP8AAPAwAAAPAwAADDwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 42,
+      "y": 4,
+      "shift_2bit_base64": "DP88AM/DAwD8MwAAw8AAPDAAADwMAAAADADADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 38,
+      "y": 4,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAQAAAAAAAAAAAAAAAEAAAAFAAAAAAAAAAAA=="
+    },
+    {
+      "x": 39,
+      "y": 5,
+      "shift_2bit_base64": "FAAEFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 38,
+      "y": 5,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAEAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAPDAAAA=="
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "shift_2bit_base64": "wP8AADD8AAAwPAAAMPzDAAMMADMD/z8z8P/D8MD/8/XD//PNw/zDTcM8TwMP/xQHMEB0UTBPEEUMcBBBPNRBVQ=="
+    },
+    {
+      "x": 14,
+      "y": 7,
+      "shift_2bit_base64": "AEAAAABAAAAAQAEAAEAAAAAAAAAAAAAAAAAAAAAAAAAAABEBAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAQAAFQUAAEUVAAAUAQAAUABQABRQUAFVRUAFABQEDQ=="
+    },
+    {
+      "x": 47,
+      "y": 7,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAMAAMAMPMDAA=="
+    },
+    {
+      "x": 15,
+      "y": 7,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAACAqAAAAKAAAACiAAAAggAAAIgAAAAAAAAAIA=="
+    },
+    {
+      "x": 46,
+      "y": 7,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAwAAADPMAAAAAAAAAAAAAAAMA=="
+    },
+    {
+      "x": 16,
+      "y": 7,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAACAAAACgAAACoAAAAqgIAAA=="
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "shift_2bit_base64": "ADQAEAAAAQAAAEBAAAAQFQAAAAEAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "shift_2bit_base64": "VUVVDQVV1QAVRdQFFVQF8FVQR/8FUdP/EBHcP0AN/MwAMQw/AAzMMwAAPDwAAMAMAADA8AAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 15,
+      "y": 8,
+      "shift_2bit_base64": "AAAAIAAAAIAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 16,
+      "y": 8,
+      "shift_2bit_base64": "oAIAAKgAAACoAgAAoAIAAKICAACCAgAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "x": 47,
+      "y": 8,
+      "shift_2bit_base64": "DAMPAD/wDwD/8AwAz/8wAA/MAwAP/wMA/A8AADwMADAz/AAAADwAAAPAAwADAAAADAAAADMAAAAAAAAADwAAAA=="
+    },
+    {
+      "x": 46,
+      "y": 8,
+      "shift_2bit_base64": "AAAAAAAAAPwAAADDAAAAPAAAAMAAAMDMAADw/wAA8z8AAM8/AADMzAAAPPwAADD8AADAwwAAAMAAAAAMAAAAAA=="
+    },
+    {
+      "x": 2,
+      "y": 8,
+      "shift_2bit_base64": "AAAAAAAAAAAAAAAAAwAAAD8AAAADAAAAMAAAAAwAAAD8AwAAMAAAADAAAADwAAAAMDwAAAADAAAMAAAAMAAAAA=="
+    },
+    {
+      "x": 47,
+      "y": 9,
+      "shift_2bit_base64": "A8AAAAAAAAAAAAAAAMAMAAAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    }
+  ],
+  "checks": {
+    "source_motion_pixels": 4400,
+    "source_dynamic_tiles": 60,
+    "static_pixel_phase_errors": 0,
+    "gear_pixel_phase_errors": 0,
+    "alpha_phase_errors": 0,
+    "changed_outside_steam_only": 0,
+    "candidate_motion_pixels": 4400,
+    "modified_coordinates_union": 1659,
+    "per_phase_changed_pixels": [
+      1017,
+      880,
+      1014,
+      985
+    ],
+    "index_copy_errors": 0,
+    "candidate_dynamic_tiles": 60,
+    "new_dynamic_tile_positions": 0,
+    "patch_tiles": 35,
+    "per_outlet": [
+      {
+        "name": "steam_upper_right",
+        "eligible_original_motion_pixels": 827,
+        "modified_coordinates": 826,
+        "band_shifts": [
+          3,
+          3,
+          2
+        ],
+        "extra_cyclic_offset": 0
+      },
+      {
+        "name": "steam_mid_right",
+        "eligible_original_motion_pixels": 326,
+        "modified_coordinates": 326,
+        "band_shifts": [
+          1,
+          1,
+          1
+        ],
+        "extra_cyclic_offset": 0
+      },
+      {
+        "name": "steam_far_right",
+        "eligible_original_motion_pixels": 281,
+        "modified_coordinates": 134,
+        "band_shifts": [
+          2,
+          1,
+          2
+        ],
+        "extra_cyclic_offset": 2
+      },
+      {
+        "name": "steam_far_left",
+        "eligible_original_motion_pixels": 312,
+        "modified_coordinates": 312,
+        "band_shifts": [
+          2,
+          0,
+          2
+        ],
+        "extra_cyclic_offset": 1
+      },
+      {
+        "name": "steam_center_left",
+        "eligible_original_motion_pixels": 188,
+        "modified_coordinates": 61,
+        "band_shifts": [
+          1,
+          0,
+          2
+        ],
+        "extra_cyclic_offset": 0
+      }
+    ],
+    "combined_steam_brightness_span_before": 3587.945,
+    "combined_steam_brightness_span_after": 1211.5,
+    "note": "Brightness span is an aggregate descriptive metric over the five eligible steam regions, not a proof of visual quality or optical flow. This is a conservative phase retiming, not a full plume redesign.",
+    "preview_gif": {
+      "size_bytes": 108400,
+      "same_candidate_full_frame_bytes": 384580,
+      "delta_saving_pct": 71.81,
+      "same_resolution_baseline_delta_bytes": 108369,
+      "colors": 145,
+      "delays_ms": [
+        140,
+        140,
+        140,
+        140
+      ],
+      "descriptors": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 256,
+          "transparent": false,
+          "encoded_lzw_bytes": 95597,
+          "nontransparent_pixels": 196608
+        },
+        {
+          "x": 0,
+          "y": 26,
+          "width": 768,
+          "height": 122,
+          "transparent": true,
+          "encoded_lzw_bytes": 3860,
+          "nontransparent_pixels": 3124
+        },
+        {
+          "x": 1,
+          "y": 26,
+          "width": 767,
+          "height": 123,
+          "transparent": true,
+          "encoded_lzw_bytes": 3799,
+          "nontransparent_pixels": 2996
+        },
+        {
+          "x": 0,
+          "y": 25,
+          "width": 768,
+          "height": 124,
+          "transparent": true,
+          "encoded_lzw_bytes": 3841,
+          "nontransparent_pixels": 3128
+        }
+      ],
+      "decoded_exact": true
+    }
+  },
+  "rom_modified": false,
+  "rom_candidate_created": false
+}

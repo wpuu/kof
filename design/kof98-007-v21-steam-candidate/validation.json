@@ -1,0 +1,142 @@
+{
+  "source_motion_pixels": 4400,
+  "source_dynamic_tiles": 60,
+  "static_pixel_phase_errors": 0,
+  "gear_pixel_phase_errors": 0,
+  "alpha_phase_errors": 0,
+  "changed_outside_steam_only": 0,
+  "candidate_motion_pixels": 4400,
+  "modified_coordinates_union": 1659,
+  "per_phase_changed_pixels": [
+    1017,
+    880,
+    1014,
+    985
+  ],
+  "index_copy_errors": 0,
+  "candidate_dynamic_tiles": 60,
+  "new_dynamic_tile_positions": 0,
+  "patch_tiles": 35,
+  "per_outlet": [
+    {
+      "name": "steam_upper_right",
+      "eligible_original_motion_pixels": 827,
+      "modified_coordinates": 826,
+      "band_shifts": [
+        3,
+        3,
+        2
+      ],
+      "extra_cyclic_offset": 0
+    },
+    {
+      "name": "steam_mid_right",
+      "eligible_original_motion_pixels": 326,
+      "modified_coordinates": 326,
+      "band_shifts": [
+        1,
+        1,
+        1
+      ],
+      "extra_cyclic_offset": 0
+    },
+    {
+      "name": "steam_far_right",
+      "eligible_original_motion_pixels": 281,
+      "modified_coordinates": 134,
+      "band_shifts": [
+        2,
+        1,
+        2
+      ],
+      "extra_cyclic_offset": 2
+    },
+    {
+      "name": "steam_far_left",
+      "eligible_original_motion_pixels": 312,
+      "modified_coordinates": 312,
+      "band_shifts": [
+        2,
+        0,
+        2
+      ],
+      "extra_cyclic_offset": 1
+    },
+    {
+      "name": "steam_center_left",
+      "eligible_original_motion_pixels": 188,
+      "modified_coordinates": 61,
+      "band_shifts": [
+        1,
+        0,
+        2
+      ],
+      "extra_cyclic_offset": 0
+    }
+  ],
+  "combined_steam_brightness_span_before": 3587.945,
+  "combined_steam_brightness_span_after": 1211.5,
+  "note": "Brightness span is an aggregate descriptive metric over the five eligible steam regions, not a proof of visual quality or optical flow. This is a conservative phase retiming, not a full plume redesign.",
+  "preview_gif": {
+    "size_bytes": 108400,
+    "same_candidate_full_frame_bytes": 384580,
+    "delta_saving_pct": 71.81,
+    "same_resolution_baseline_delta_bytes": 108369,
+    "colors": 145,
+    "delays_ms": [
+      140,
+      140,
+      140,
+      140
+    ],
+    "descriptors": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 256,
+        "transparent": false,
+        "encoded_lzw_bytes": 95597,
+        "nontransparent_pixels": 196608
+      },
+      {
+        "x": 0,
+        "y": 26,
+        "width": 768,
+        "height": 122,
+        "transparent": true,
+        "encoded_lzw_bytes": 3860,
+        "nontransparent_pixels": 3124
+      },
+      {
+        "x": 1,
+        "y": 26,
+        "width": 767,
+        "height": 123,
+        "transparent": true,
+        "encoded_lzw_bytes": 3799,
+        "nontransparent_pixels": 2996
+      },
+      {
+        "x": 0,
+        "y": 25,
+        "width": 768,
+        "height": 124,
+        "transparent": true,
+        "encoded_lzw_bytes": 3841,
+        "nontransparent_pixels": 3128
+      }
+    ],
+    "decoded_exact": true
+  },
+  "task": "KOF98-007-V21",
+  "status": "candidate pending visual approval",
+  "source_git_blob_sha": "2c2b76810e4d63a4c48c10ba3d5a322b3d587582",
+  "source_archive_bytes": 2130184,
+  "rom_write_count": 0,
+  "rom_runtime_verified": false,
+  "original_slot_budget": 1132,
+  "original_payload_bytes": 144896,
+  "expected_candidate_slot_budget_same": true,
+  "actual_rom_payload_rebuilt": false
+}

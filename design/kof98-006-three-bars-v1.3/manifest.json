@@ -2,9 +2,13 @@
   "project": "KOF98-006 Three Bars",
   "version": "1.3",
   "status": "ART_ASSET_CANDIDATE_NOT_ROM_READY",
-  "source_reference_sha256": "7164e57e7ac357e39850a0d7a6711565fd4253d8a34889d89904c5004358e9d5",
-  "base_commit": "7bab604f287f1668b0557eb0d62e8e298c3532ae",
-  "archive": "design/kof98-006-three-bars-v1.3.zip",
+  "github_archive": "design/kof98-006-three-bars-v1.3.zip",
+  "github_archive_sha256": "96c15da7d900caaab49d56a65f6d12ae6ecc7d6ba5adfdfe6019f09d3f3978bd",
+  "github_archive_bytes": 4725,
+  "github_rgba_sprite_count": 5,
+  "full_session_archive": "KOF98-006-Three-Bars-v1.3.zip",
+  "full_session_archive_sha256": "e14c1196e979db37b513c1bd5a660da3e25556d50a3828f696f5bca7808be85d",
+  "full_session_archive_bytes": 8020,
   "scope": [
     "health bar",
     "blue break gauge",
@@ -12,34 +16,16 @@
   ],
   "excluded": [
     "portrait frames",
-    "character portraits",
     "timer",
     "whole HUD",
     "decorative panels"
   ],
   "geometry": {
-    "health_frame": "105x9",
-    "health_fill": "101x5",
-    "submeter_frame": "44x6",
-    "submeter_fill": "40x2"
+    "health": "105x9",
+    "break": "44x6",
+    "defense": "44x6"
   },
-  "health_states": [
-    "full green",
-    "full yellow",
-    "hit with damage trail",
-    "low red frame with 1px visible marker"
-  ],
-  "submeter_states": [
-    "blue full/half",
-    "cyan full/half"
-  ],
-  "indexed_png": "per-sprite 16-colour indexed PNG drafts, index 0 transparent",
-  "unresolved": [
-    "left/right 1px marker anchor differs between reference and frozen ROM notes",
-    "blue break and cyan defense visuals are not bound to current runtime states",
-    "Neo Geo C-ROM plane interleave, tile order, BGR555 byte order and shared tile use unverified"
-  ],
+  "rom_ready": false,
   "rom_modified": false,
-  "rom_candidate_generated": false,
   "kawaks_tested": false
 }

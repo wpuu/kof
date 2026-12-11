@@ -9,13 +9,16 @@
 2. 破防槽（蓝）。
 3. 防御槽（青）。
 
-- [三根条 ZIP 素材包](design/kof98-006-three-bars-v1.3.zip)
-- [V1.3 交付说明](docs/2026-12-11-kof98-006-three-bars-v1.3.md)
+- [GitHub三根条PNG素材ZIP](design/kof98-006-three-bars-v1.3.zip)：5个RGBA源PNG + 三条预览 + README/manifest。
+- [V1.3交付说明](docs/2026-12-11-kof98-006-three-bars-v1.3.md)
 - [素材清单](design/kof98-006-three-bars-v1.3/manifest.json)
+
+本会话另交付完整16色索引素材包，含native与indexed PNG：
+- `KOF98-006-Three-Bars-v1.3.zip`（本会话附件；SHA-256 e14c1196e979db37b513c1bd5a660da3e25556d50a3828f696f5bca7808be85d）。
 
 不包含头像、计时器、整套HUD或额外装饰面板。严格沿用生命框105×9、生命填充101×5、副槽框44×6、副槽填充40×2。
 
-ZIP是独立美术素材，不是ROM补丁或已验证Neo Geo C-ROM数据。当前未修改ROM、未生成ROM候选、未运行Kawaks。蓝色破防槽和青色防御槽按本轮参考图提供；它们与既有ROM状态/紫色副槽定稿的对应关系尚未变更，须单独核实。
+素材ZIP是独立美术素材，不是ROM补丁或已验证Neo Geo C-ROM数据。当前未修改ROM、未生成ROM候选、未运行Kawaks。蓝色破防槽和青色防御槽按本轮参考图提供；它们与既有ROM状态/紫色副槽定稿的对应关系尚未变更，须单独核实。
 
 ## ROM基线与其他任务
 

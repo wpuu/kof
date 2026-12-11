@@ -1,0 +1,31 @@
+{
+  "project": "KOF98-006 Three Bars",
+  "version": "1.4",
+  "scope": [
+    "health bar",
+    "blue break gauge",
+    "cyan defense gauge"
+  ],
+  "excluded": [
+    "portrait",
+    "timer",
+    "whole HUD",
+    "decorative panel"
+  ],
+  "geometry": {
+    "health_frame": "105x9",
+    "health_fill": "101x5",
+    "break_gauge": "44x6",
+    "defense_gauge": "44x6",
+    "aux_fill": "40x2"
+  },
+  "health_states": [
+    "full green",
+    "full yellow",
+    "hit silver trail",
+    "low red 1px marker"
+  ],
+  "rom_ready": false,
+  "rom_modified": false,
+  "kawaks_tested": false
+}

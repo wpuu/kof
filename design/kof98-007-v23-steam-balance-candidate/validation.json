@@ -1,0 +1,380 @@
+{
+  "task": "KOF98-007-V23",
+  "status": "OFFLINE_ART_CANDIDATE_PENDING_VISUAL_APPROVAL",
+  "base_v20_commit": "611e0c859d1b57f8d0d6d484be181cecd5e564a4",
+  "base_v21_commit": "ec0e30f671e5fe7d2a0bf9f7f4e0b29f18b6b26d",
+  "base_v22_commit": "dc2fe4626b5f40d6313f2260c4d641d2b39b8306",
+  "source_archive_blob": "2c2b76810e4d63a4c48c10ba3d5a322b3d587582",
+  "method": "Constrained coordinate descent over existing V22 shape-change coordinates. Retain all 381 non-cyclic RGB patterns; allow at most one visible phase per coordinate to use another original same-coordinate V20 value, with RGB Euclidean distance <=26 and absolute luma delta <=12. No spatial copying. Objective penalizes aggregate and per-outlet brightness spans and cycle luma variation, plus distance from V22. Four phases remain 140 ms each.",
+  "source_dimensions": [
+    768,
+    256
+  ],
+  "frames": 4,
+  "delays_ms": [
+    140,
+    140,
+    140,
+    140
+  ],
+  "verified_source_zip_members_crc": 9,
+  "verified_source_png_chunks_crc": 36,
+  "source_v21_opaque_rgb_mismatch": 0,
+  "source_v22_opaque_rgb_mismatch": 0,
+  "source_dynamic_pixels": 4400,
+  "candidate_dynamic_pixels": 4400,
+  "source_dynamic_tiles": 60,
+  "candidate_dynamic_tiles": 60,
+  "new_dynamic_tile_positions": 0,
+  "changed_coordinates_vs_v21": 381,
+  "non_cyclic_density_pattern_coordinates": 381,
+  "changed_coordinates_vs_v22": 104,
+  "changed_per_phase_vs_v21": [
+    144,
+    159,
+    177,
+    148
+  ],
+  "changed_per_phase_vs_v22": [
+    20,
+    39,
+    44,
+    1
+  ],
+  "static_pixel_phase_errors": 0,
+  "gear_pixel_phase_errors": 0,
+  "changed_outside_eligible_steam": 0,
+  "original_motion_mask_mismatches": 0,
+  "alpha_phase_errors": 0,
+  "local_index_range_errors": 0,
+  "native_index_static_errors": 0,
+  "native_index_gear_errors": 0,
+  "native_index_motion_mask_mismatches": 0,
+  "new_global_palette_colors": 0,
+  "native_patch_replay_mismatches": 0,
+  "patch_tile_count": 27,
+  "metrics": {
+    "span21": 1213.1985999999742,
+    "span22": 1684.560199999949,
+    "span23": 977.9387999999744,
+    "touched": 104,
+    "vs22": 104,
+    "shapeCoords": 381,
+    "nonCyclic": 381,
+    "dynamic": 4400,
+    "tiles": 60,
+    "newTiles": 0,
+    "maskErrors": 0,
+    "staticErrors": 0,
+    "gearErrors": 0,
+    "outsideErrors": 0,
+    "alphaErrors": 0,
+    "indexErrors": 0,
+    "nativeIndexStaticErrors": 0,
+    "nativeIndexGearErrors": 0,
+    "sourceIndexMaskErrors": 0,
+    "newColorCount": 0,
+    "phase21": [
+      144,
+      159,
+      177,
+      148
+    ],
+    "phase22": [
+      20,
+      39,
+      44,
+      1
+    ],
+    "maxDist": 24.351591323771842,
+    "outletMotion": [
+      827,
+      326,
+      281,
+      312,
+      188
+    ],
+    "eligible": [
+      827,
+      326,
+      281,
+      312,
+      188
+    ],
+    "modified": [
+      149,
+      75,
+      64,
+      47,
+      46
+    ],
+    "individual": [
+      {
+        "name": "steam_upper_right",
+        "v21": 3335.745599999922,
+        "v22": 3070.4163999999,
+        "v23": 2753.5751999999193,
+        "sums": [
+          60981.8131999998,
+          59754.749199999875,
+          58228.23799999988,
+          60034.30459999978
+        ]
+      },
+      {
+        "name": "steam_mid_right",
+        "v21": 999.325200000003,
+        "v22": 346.8970000000154,
+        "v23": 335.9034000000174,
+        "sums": [
+          27575.744999999984,
+          27698.525199999975,
+          27906.960199999994,
+          27571.056799999977
+        ]
+      },
+      {
+        "name": "steam_far_right",
+        "v21": 451.62900000001173,
+        "v22": 517.65779999999,
+        "v23": 412.72379999998884,
+        "sums": [
+          31335.615400000002,
+          31650.748399999975,
+          31637.11799999999,
+          31238.024599999986
+        ]
+      },
+      {
+        "name": "steam_far_left",
+        "v21": 589.7851999999875,
+        "v22": 647.7393999999913,
+        "v23": 595.7763999999879,
+        "sums": [
+          31623.66879999996,
+          31764.00339999996,
+          32219.445199999947,
+          31918.313599999954
+        ]
+      },
+      {
+        "name": "steam_center_left",
+        "v21": 668.4411999999902,
+        "v22": 697.0455999999976,
+        "v23": 651.4664000000048,
+        "sums": [
+          20860.268399999975,
+          21511.73479999998,
+          21410.06079999997,
+          21107.45659999999
+        ]
+      }
+    ],
+    "global_sums": {
+      "v21": [
+        172918.80479999975,
+        173240.33619999976,
+        172027.13759999978,
+        172839.48319999967
+      ],
+      "v22": [
+        172487.8729999997,
+        172735.94659999976,
+        171051.3863999998,
+        171858.1625999997
+      ],
+      "v23": [
+        172377.1107999997,
+        172379.76099999977,
+        171401.8221999998,
+        171869.15619999968
+      ]
+    },
+    "cyclic_variation": {
+      "v21": 2426.3971999999485,
+      "v22": 3369.120399999898,
+      "v23": 1955.8775999999489
+    },
+    "target": 1091.878739999977,
+    "startLoss": 2.4542092900098624,
+    "finalLoss": 0.044396158852516576,
+    "passes": 7,
+    "availableAlternatives": 186
+  },
+  "outlets": [
+    {
+      "name": "steam_upper_right",
+      "eligible": 827,
+      "modified_vs_v21": 149,
+      "v21_brightness_sum": [
+        61264.81519999981,
+        60084.536599999876,
+        57929.069599999886,
+        60427.158399999775
+      ],
+      "v22_brightness_sum": [
+        61092.298799999786,
+        59892.09699999988,
+        58021.882399999886,
+        60034.30459999978
+      ],
+      "v23_brightness_sum": [
+        60981.8131999998,
+        59754.749199999875,
+        58228.23799999988,
+        60034.30459999978
+      ]
+    },
+    {
+      "name": "steam_mid_right",
+      "eligible": 326,
+      "modified_vs_v21": 75,
+      "v21_brightness_sum": [
+        27421.151199999986,
+        28022.372999999978,
+        28420.47639999999,
+        27501.27219999997
+      ],
+      "v22_brightness_sum": [
+        27575.744999999984,
+        27738.563399999974,
+        27906.960199999994,
+        27560.06319999998
+      ],
+      "v23_brightness_sum": [
+        27575.744999999984,
+        27698.525199999975,
+        27906.960199999994,
+        27571.056799999977
+      ]
+    },
+    {
+      "name": "steam_far_right",
+      "eligible": 281,
+      "modified_vs_v21": 64,
+      "v21_brightness_sum": [
+        31630.817600000002,
+        31809.354999999978,
+        31817.344399999994,
+        31365.715399999983
+      ],
+      "v22_brightness_sum": [
+        31365.783199999998,
+        31755.682399999976,
+        31540.137199999997,
+        31238.024599999986
+      ],
+      "v23_brightness_sum": [
+        31335.615400000002,
+        31650.748399999975,
+        31637.11799999999,
+        31238.024599999986
+      ]
+    },
+    {
+      "name": "steam_far_left",
+      "eligible": 312,
+      "modified_vs_v21": 47,
+      "v21_brightness_sum": [
+        31688.84099999996,
+        31754.447999999964,
+        32278.626199999948,
+        32171.76039999995
+      ],
+      "v22_brightness_sum": [
+        31593.777599999958,
+        31792.289799999962,
+        32241.51699999995,
+        31918.313599999954
+      ],
+      "v23_brightness_sum": [
+        31623.66879999996,
+        31764.00339999996,
+        32219.445199999947,
+        31918.313599999954
+      ]
+    },
+    {
+      "name": "steam_center_left",
+      "eligible": 188,
+      "modified_vs_v21": 46,
+      "v21_brightness_sum": [
+        20913.17979999998,
+        21569.62359999997,
+        21581.62099999997,
+        21373.576799999984
+      ],
+      "v22_brightness_sum": [
+        20860.268399999975,
+        21557.313999999973,
+        21340.889599999973,
+        21107.45659999999
+      ],
+      "v23_brightness_sum": [
+        20860.268399999975,
+        21511.73479999998,
+        21410.06079999997,
+        21107.45659999999
+      ]
+    }
+  ],
+  "combined_steam_brightness_span": {
+    "v21": 1213.1985999999742,
+    "v22": 1684.560199999949,
+    "v23": 977.9387999999744,
+    "reduction_vs_v22_pct": 41.94693665444523,
+    "note": "Aggregate Rec.709 RGB luma sum span; not a visual or optical-flow guarantee."
+  },
+  "gif": {
+    "bytes": 108196,
+    "v22_bytes": 108121,
+    "full_frame_comparison_bytes": 384597,
+    "delta_saving_pct": 71.8676952758342,
+    "descriptors": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 256,
+        "encoded_lzw_bytes": 95575,
+        "nontransparent_pixels": 196608
+      },
+      {
+        "x": 0,
+        "y": 26,
+        "width": 768,
+        "height": 122,
+        "encoded_lzw_bytes": 3806,
+        "nontransparent_pixels": 3046
+      },
+      {
+        "x": 1,
+        "y": 26,
+        "width": 767,
+        "height": 123,
+        "encoded_lzw_bytes": 3745,
+        "nontransparent_pixels": 2929
+      },
+      {
+        "x": 0,
+        "y": 25,
+        "width": 768,
+        "height": 124,
+        "encoded_lzw_bytes": 3769,
+        "nontransparent_pixels": 2999
+      }
+    ],
+    "decoded_rgb_mismatches": 0,
+    "full_frame_decoded_rgb_mismatches": 0
+  },
+  "rom_writes": 0,
+  "rom_runtime_verified": false,
+  "rom_payload_rebuilt": false,
+  "source_slot_budget": 1132,
+  "source_payload_bytes": 144896,
+  "notes": [
+    "All 381 V22 non-cyclic shape coordinates remain non-cyclic relative to V21. RGB brightness balance is a numerical candidate, not independently judged visual naturalness.",
+    "GIF uses the V21 global palette; its reconstructed RGB frames, not native 4bpp tile payload, are checked. Native source selector replay checks RGB, original native index and alpha.",
+    "No ROM write or ROM payload rebuild; main and previous candidates must remain unchanged."
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "task": "KOF98-007-V22",
+  "status": "OFFLINE_ART_CANDIDATE_PENDING_VISUAL_APPROVAL",
+  "base_v21_commit": "ec0e30f671e5fe7d2a0bf9f7f4e0b29f18b6b26d",
+  "base_v20_commit": "611e0c859d1b57f8d0d6d484be181cecd5e564a4",
+  "source_archive_blob": "2c2b76810e4d63a4c48c10ba3d5a322b3d587582",
+  "source_preview_blob": "9e53c04e3f3a83332904bddedfbf0294b2a37995",
+  "method": "Same-coordinate V20 native-index source selection; independent destination phase quantization to an advected local density field with curved transverse modulation and distal attenuation. Original V21 selectors preserved outside original moving steam pixels. Non-cyclic selections may repeat or omit source phase values; no spatial color copying.",
+  "source_dimensions": [
+    768,
+    256
+  ],
+  "frames": 4,
+  "delays_ms": [
+    140,
+    140,
+    140,
+    140
+  ],
+  "v21_native_opaque_rgb_mismatch": 0,
+  "source_dynamic_pixels": 4400,
+  "candidate_dynamic_pixels": 4400,
+  "source_dynamic_tiles": 60,
+  "candidate_dynamic_tiles": 60,
+  "new_dynamic_tile_positions": 0,
+  "changed_coordinates_vs_v21": 381,
+  "non_cyclic_density_pattern_coordinates": 381,
+  "changed_per_phase": [
+    134,
+    150,
+    159,
+    147
+  ],
+  "static_pixel_phase_errors": 0,
+  "gear_pixel_phase_errors": 0,
+  "changed_outside_eligible_steam": 0,
+  "original_motion_mask_mismatches": 0,
+  "alpha_phase_errors": 0,
+  "local_index_range_errors": 0,
+  "new_global_palette_colors": 0,
+  "source_native_index_range_errors": 0,
+  "patch_tile_count": 27,
+  "changed_pixel_mean_luma_abs_delta": 3.026230447248524,
+  "outlets": [
+    {
+      "name": "steam_upper_right",
+      "eligible": 827,
+      "modified": 149,
+      "non_cyclic_density_patterns": 149,
+      "v21_brightness_sum": [
+        61264.82,
+        60084.54,
+        57929.07,
+        60427.16
+      ],
+      "v22_brightness_sum": [
+        61092.3,
+        59892.1,
+        58021.88,
+        60034.3
+      ]
+    },
+    {
+      "name": "steam_mid_right",
+      "eligible": 326,
+      "modified": 75,
+      "non_cyclic_density_patterns": 75,
+      "v21_brightness_sum": [
+        27421.15,
+        28022.37,
+        28420.48,
+        27501.27
+      ],
+      "v22_brightness_sum": [
+        27575.74,
+        27738.56,
+        27906.96,
+        27560.06
+      ]
+    },
+    {
+      "name": "steam_far_right",
+      "eligible": 281,
+      "modified": 64,
+      "non_cyclic_density_patterns": 64,
+      "v21_brightness_sum": [
+        31630.82,
+        31809.35,
+        31817.34,
+        31365.72
+      ],
+      "v22_brightness_sum": [
+        31365.78,
+        31755.68,
+        31540.14,
+        31238.02
+      ]
+    },
+    {
+      "name": "steam_far_left",
+      "eligible": 312,
+      "modified": 47,
+      "non_cyclic_density_patterns": 47,
+      "v21_brightness_sum": [
+        31688.84,
+        31754.45,
+        32278.63,
+        32171.76
+      ],
+      "v22_brightness_sum": [
+        31593.78,
+        31792.29,
+        32241.52,
+        31918.31
+      ]
+    },
+    {
+      "name": "steam_center_left",
+      "eligible": 188,
+      "modified": 46,
+      "non_cyclic_density_patterns": 46,
+      "v21_brightness_sum": [
+        20913.18,
+        21569.62,
+        21581.62,
+        21373.58
+      ],
+      "v22_brightness_sum": [
+        20860.27,
+        21557.31,
+        21340.89,
+        21107.46
+      ]
+    }
+  ],
+  "combined_steam_brightness_span": {
+    "v21": 1213.1985999999742,
+    "v22": 1684.560199999949,
+    "note": "descriptive metric, not optical-flow or visual-quality proof"
+  },
+  "gif": {
+    "bytes": 108121,
+    "v21_bytes": 108400,
+    "full_frame_comparison_bytes": 384570,
+    "delta_saving_pct": 71.88522245624983,
+    "descriptors": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 256,
+        "nontransparent_pixels": 196608,
+        "encoded_lzw_bytes": 95575
+      },
+      {
+        "x": 0,
+        "y": 26,
+        "width": 768,
+        "height": 122,
+        "nontransparent_pixels": 3020,
+        "encoded_lzw_bytes": 3785
+      },
+      {
+        "x": 1,
+        "y": 26,
+        "width": 767,
+        "height": 123,
+        "nontransparent_pixels": 2892,
+        "encoded_lzw_bytes": 3721
+      },
+      {
+        "x": 0,
+        "y": 25,
+        "width": 768,
+        "height": 124,
+        "nontransparent_pixels": 2973,
+        "encoded_lzw_bytes": 3739
+      }
+    ],
+    "decoded_index_mismatches": 0,
+    "full_frame_decoded_index_mismatches": 0
+  },
+  "rom_writes": 0,
+  "rom_runtime_verified": false,
+  "rom_payload_rebuilt": false,
+  "source_slot_budget": 1132,
+  "source_payload_bytes": 144896,
+  "notes": [
+    "Exact original motion mask retained; no additional dynamic block positions or phase count. ROM slot allocation and encoded byte count for V22 are not independently rebuilt.",
+    "Outward flow vectors are artistic estimates from the existing geometry; no physical simulation or subjective visual approval claimed.",
+    "The original static background, alpha mask, gear animation, V20 and V21 files are not changed."
+  ],
+  "native_patch_replay_mismatches": 0
+}

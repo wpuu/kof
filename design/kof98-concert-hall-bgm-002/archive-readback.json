@@ -1,0 +1,31 @@
+{
+  "commit": "a48a29da8bf78a5613c6f2fe1f64f72733fbede6",
+  "verification": "Complete base64 readback of all three ZIPs equals the SHA256-verified source transfer byte-for-byte",
+  "archives": [
+    {
+      "name": "kof98-concert-bgm-002-audio.zip",
+      "bytes": 750075,
+      "sha256": "6193b05221253b6b5565b0d65c7f4905f8632d4b4a8be83dd5344c27983c34f4",
+      "git_blob": "d44f10d94a9521171da75d1c3a623e0fbe1fd3cd",
+      "identical": true
+    },
+    {
+      "name": "kof98-concert-bgm-002-vgm.zip",
+      "bytes": 359053,
+      "sha256": "a0aa8a4ff3b3dfef10ac312e440495c3ba8285dba99da9d907543730ce87afa4",
+      "git_blob": "0a1d20cd83785f620c498a7a985da83e4f9991de",
+      "identical": true
+    },
+    {
+      "name": "kof98-concert-bgm-002-master.zip",
+      "bytes": 765570,
+      "sha256": "33b21b6b99b062d7c78f74428ab9446c327a399895cb6383268d96a777adc2ba",
+      "git_blob": "45a27811e1149cf0f97b678862ece44df375f604",
+      "identical": true
+    }
+  ],
+  "archive": "PASS",
+  "rom_binding": "HOLD",
+  "rom_modified": false,
+  "emulator_playback": "not verified; libgme probe silence"
+}

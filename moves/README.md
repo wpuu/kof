@@ -1,3 +1,5 @@
+[**打开中文招式查询**](https://wpuu.github.io/kof/)　·　[下载玩家简表](play/KOF98.xlsx)
+
 # KOF98 招式数据 · 第一期
 
 [下载 Excel](KOF98.xlsx) · [本次变化](history/98eaf4dd59c23317b14c89a3926941273eacdae45ca7d3044f464db94cba0a77.md) · [历史](history/) · [数据](data.json)

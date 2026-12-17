@@ -2,9 +2,9 @@
 
 # KOF98 招式数据 · 第一期
 
-[下载 Excel](KOF98.xlsx) · [本次变化](history/d7aa536e6e91ec01fc0abaf25ba47911929eb956fc16fb189ec4df1e03d52f65.md) · [历史](history/) · [数据](data.json)
+[下载 Excel](KOF98.xlsx) · [本次变化](history/8520f46479bfbfd6e6c90eea0d373c9bf7e7c892e07da5d23c3afed2c101df08.md) · [历史](history/) · [数据](data.json)
 
-主包 SHA256 `d7aa536e6e91ec01fc0abaf25ba47911929eb956fc16fb189ec4df1e03d52f65`
+主包 SHA256 `8520f46479bfbfd6e6c90eea0d373c9bf7e7c892e07da5d23c3afed2c101df08`
 
 按人物筛选。生成物与普通技是不同入口，原始参数保留修正前的数值。数字 0 与空白含义不同，空白表示未确定。
 

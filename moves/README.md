@@ -2,9 +2,9 @@
 
 # KOF98 招式数据 · 第一期
 
-[下载 Excel](KOF98.xlsx) · [本次变化](history/18743921335e8f1103dbe9af8171fe683eacd72ba0fa3483031da2936b32ad49.md) · [历史](history/) · [数据](data.json)
+[下载 Excel](KOF98.xlsx) · [本次变化](history/11686026106e8b533243a4134809e8de732932476abf0d806760a48aa907b44e.md) · [历史](history/) · [数据](data.json)
 
-主包 SHA256 `18743921335e8f1103dbe9af8171fe683eacd72ba0fa3483031da2936b32ad49`
+主包 SHA256 `11686026106e8b533243a4134809e8de732932476abf0d806760a48aa907b44e`
 
 按人物筛选。生成物与普通技是不同入口，原始参数保留修正前的数值。数字 0 与空白含义不同，空白表示未确定。
 
@@ -27,7 +27,7 @@
 | [大门五郎](characters/02.md) | 0 | 45 | 8 | 64 | 20 |
 | [特瑞](characters/03.md) | 4 | 45 | 12 | 64 | 19 |
 | [安迪](characters/04.md) | 3 | 45 | 14 | 64 | 55 |
-| [东丈](characters/05.md) | 5 | 45 | 16 | 64 | 33 |
+| [东丈](characters/05.md) | 4 | 45 | 16 | 64 | 33 |
 | [坂崎良](characters/06.md) | 7 | 45 | 20 | 64 | 28 |
 | [罗伯特](characters/07.md) | 8 | 45 | 23 | 64 | 22 |
 | [坂崎由莉](characters/08.md) | 6 | 45 | 20 | 64 | 32 |
